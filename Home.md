@@ -12,3 +12,9 @@
   - [ ] [dial.nvim](https://github.com/monaqa/dial.nvim)
   - [ ] [vim-rengbang](https://github.com/deris/vim-rengbang)
   - [ ] DAP
+    - [x] nvim-dap
+    - [ ] nvim-dap-ui
+    - lang
+      - [x] Rust
+      - [ ] others
+    
