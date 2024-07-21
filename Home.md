@@ -11,3 +11,4 @@
   - [ ] [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
   - [ ] [dial.nvim](https://github.com/monaqa/dial.nvim)
   - [ ] [vim-rengbang](https://github.com/deris/vim-rengbang)
+  - [ ] DAP
