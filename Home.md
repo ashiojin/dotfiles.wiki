@@ -13,8 +13,11 @@
   - [ ] [vim-rengbang](https://github.com/deris/vim-rengbang)
   - [ ] DAP
     - [x] nvim-dap
-    - [ ] nvim-dap-ui
+    - [x] nvim-dap-ui
     - lang
       - [x] Rust
       - [ ] others
+    - [ ] replace nvim-dap-projects with other plugins or a self-written scripts/plugins
+      - nvim-dap-projects removes existing adapters/configurations before loading local lua file.
+        But I want to merge them.
     
