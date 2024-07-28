@@ -2,6 +2,7 @@
 
 - [ ] CI
   - [ ] lint
+  - [ ] nvim healthcheck (check ERROR)
   - [ ] other distros
 
 
@@ -22,3 +23,8 @@
         But I want to merge them.
   - [ ] [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
   - [ ] [flash.nvim](https://github.com/folke/flash.nvim)
+
+- learn how to use
+  - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
+  - [ ] telescope
+  - [ ] nvim-dap-ui
