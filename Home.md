@@ -21,4 +21,4 @@
       - nvim-dap-projects removes existing adapters/configurations before loading local lua file.
         But I want to merge them.
   - [ ] [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
-    
+  - [ ] [flash.nvim](https://github.com/folke/flash.nvim)
