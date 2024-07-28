@@ -8,7 +8,6 @@
 
 - [ ] neovim plugins
   - [x] [nvim-surround](https://github.com/kylechui/nvim-surround)
-    - [ ] learn how to use
   - [x] [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
   - [x] [dial.nvim](https://github.com/monaqa/dial.nvim)
   - [ ] [vim-rengbang](https://github.com/deris/vim-rengbang)
