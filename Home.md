@@ -33,4 +33,4 @@
     - Workaround @ 2024/8/12 : patch
       - [x] submodules & patch
       - [ ] because of the patch, the submodule in `.config/nvim/src` is dirty... It makes developing dotfiles combersome...
-        - Use clone (with `--branch <tag>`) insted of submodule
+        - Use clone (with `--branch <tag>`) insted of submodule. And ignore the directory.
