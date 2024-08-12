@@ -27,3 +27,9 @@
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
   - [x] telescope
   - [ ] nvim-dap-ui
+
+- Others
+  - [ ] which-key.nvim issue : `<c-o>zz` in insert mode
+    - Workaround @ 2024/8/12 : clone(as git submodules) & patch 
+      - [x] clone&patch
+      - [ ] because of the patch, `.config/nvim/src` is dirty... It makes developing dotfiles combersome...
