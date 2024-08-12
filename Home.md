@@ -30,6 +30,7 @@
 
 - Others
   - [ ] which-key.nvim issue : `<c-o>zz` in insert mode
-    - Workaround @ 2024/8/12 : clone(as git submodules) & patch 
-      - [x] clone&patch
-      - [ ] because of the patch, `.config/nvim/src` is dirty... It makes developing dotfiles combersome...
+    - Workaround @ 2024/8/12 : patch
+      - [x] submodules & patch
+      - [ ] because of the patch, the submodule in `.config/nvim/src` is dirty... It makes developing dotfiles combersome...
+        - Use clone (with `--branch <tag>`) insted of submodule
