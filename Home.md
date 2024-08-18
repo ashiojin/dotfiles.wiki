@@ -25,7 +25,10 @@
 
 - learn how to use
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
-    - [x] `ysiw)`, `ysa)}`
+    - [x] `ysiw)` : カーソルの箇所の単語を `()` で囲う
+    - [x] `ysa)}` : カーソルの箇所の `()` に囲まれた部分を `{}` で囲う
+    - [x] `ds)` : カーソルの箇所の囲っている `()` を削除
+    - [ ] ...
   - [x] telescope
   - [ ] nvim-dap-ui
 
