@@ -25,6 +25,7 @@
 
 - learn how to use
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
+    - [x] `ysiw)`, `ysa)}`
   - [x] telescope
   - [ ] nvim-dap-ui
 
