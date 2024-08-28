@@ -23,6 +23,8 @@
   - [ ] [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
   - [x] [flash.nvim](https://github.com/folke/flash.nvim)
   - [ ] git interface
+    - [ ] neogit
+    - ...
 
 - learn how to use
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
