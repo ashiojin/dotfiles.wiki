@@ -25,6 +25,7 @@
   - [ ] git interface
     - [ ] neogit
     - ...
+  - [ ] [avante.nvim](https://github.com/yetone/avante.nvim)
 
 - learn how to use
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
