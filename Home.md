@@ -1,6 +1,6 @@
 # TODO
 
-- [ ] CI
+- CI
   - [ ] lint
   - [ ] nvim healthcheck (check ERROR)
   - [ ] other distros
