@@ -7,6 +7,8 @@
 
 
 - neovim plugins
+  - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
+  - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
     - lang
@@ -19,8 +21,6 @@
   - git interface
     - [ ] neogit
     - ...
-  - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
-  - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
   - Installed
     - [x] [nvim-surround](https://github.com/kylechui/nvim-surround)
     - [x] [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
