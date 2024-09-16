@@ -6,21 +6,21 @@
   - [ ] other distros
 
 
-- [ ] neovim plugins
-  - [ ] [vim-rengbang](https://github.com/deris/vim-rengbang)
-  - [ ] DAP
+- neovim plugins
+  - [vim-rengbang](https://github.com/deris/vim-rengbang)
+  - DAP
     - lang
       - [x] Rust
       - [ ] others
     - [ ] replace nvim-dap-projects with other plugins or a self-written scripts/plugins
       - nvim-dap-projects removes existing adapters/configurations before loading local lua file.
         But I want to merge them.
-  - [ ] [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
-  - [ ] git interface
+  - [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
+  - git interface
     - [ ] neogit
     - ...
-  - [ ] [avante.nvim](https://github.com/yetone/avante.nvim) : AI
-  - [ ] [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
+  - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
+  - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
   - Installed
     - [x] [nvim-surround](https://github.com/kylechui/nvim-surround)
     - [x] [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
