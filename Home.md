@@ -25,7 +25,8 @@
   - [ ] git interface
     - [ ] neogit
     - ...
-  - [ ] [avante.nvim](https://github.com/yetone/avante.nvim)
+  - [ ] [avante.nvim](https://github.com/yetone/avante.nvim) : AI
+  - [ ] [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
 
 - learn how to use
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
