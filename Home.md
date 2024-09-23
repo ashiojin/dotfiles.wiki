@@ -8,7 +8,6 @@
 
 - neovim plugins
   - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
-  - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
     - lang
@@ -28,6 +27,7 @@
     - [x] [flash.nvim](https://github.com/folke/flash.nvim)
     - [x] nvim-dap
     - [x] nvim-dap-ui
+    - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
     
 
 - learn how to use
