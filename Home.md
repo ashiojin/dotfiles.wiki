@@ -21,12 +21,12 @@
     - [ ] neogit
     - ...
   - Installed
-    - [x] [nvim-surround](https://github.com/kylechui/nvim-surround)
-    - [x] [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
-    - [x] [dial.nvim](https://github.com/monaqa/dial.nvim)
-    - [x] [flash.nvim](https://github.com/folke/flash.nvim)
-    - [x] nvim-dap
-    - [x] nvim-dap-ui
+    - [nvim-surround](https://github.com/kylechui/nvim-surround)
+    - [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
+    - [dial.nvim](https://github.com/monaqa/dial.nvim)
+    - [flash.nvim](https://github.com/folke/flash.nvim)
+    - nvim-dap
+    - nvim-dap-ui
     - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
     
 
