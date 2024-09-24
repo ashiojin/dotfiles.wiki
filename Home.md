@@ -28,9 +28,11 @@
     - nvim-dap
     - nvim-dap-ui
     - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
+    - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
     
 
 - learn how to use
+  - [ ] [avante.nvim](https://github.com/yetone/avante.nvim) : AI
   - [ ] [nvim-surround](https://github.com/kylechui/nvim-surround)
     - [x] `ysiw)` : カーソルの箇所の単語を `()` で囲う
     - [x] `ysa)}` : カーソルの箇所の `()` に囲まれた部分を `{}` で囲う
