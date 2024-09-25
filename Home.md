@@ -7,7 +7,6 @@
 
 
 - neovim plugins
-  - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
     - lang
@@ -20,6 +19,7 @@
   - git interface
     - [ ] neogit
     - ...
+  - [supermaven.nvim](https://dotfyle.com/plugins/supermaven-inc/supermaven-nvim) : Copilot
   - Installed
     - [nvim-surround](https://github.com/kylechui/nvim-surround)
     - [close-buffers.nvim](https://github.com/kazhala/close-buffers.nvim)
