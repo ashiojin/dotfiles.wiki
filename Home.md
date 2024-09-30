@@ -41,6 +41,7 @@
     - [ ] ...
   - [x] telescope
   - [ ] nvim-dap-ui
+  - [ ] Customize [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)
 
 - Others
   - [ ] which-key.nvim issue : `<c-o>zz` in insert mode
