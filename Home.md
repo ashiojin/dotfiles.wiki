@@ -5,9 +5,6 @@
   - [ ] nvim healthcheck (check ERROR)
   - [ ] other distros
 
-- TODO
-  - [ ] Use `ts_ls` instead of `tsserver` which is deprecated. lspconfig will remove it at v0.2.1
-
 - neovim plugins
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
