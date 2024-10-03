@@ -49,3 +49,4 @@
       - [x] submodules & patch
       - [ ] because of the patch, the submodule in `.config/nvim/src` is dirty... It makes developing dotfiles combersome...
         - Use clone (with `--branch <tag>`) insted of submodule. And ignore the directory.
+      - Check the [Issue](https://github.com/folke/which-key.nvim/issues/827)
