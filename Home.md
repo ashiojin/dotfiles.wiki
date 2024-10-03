@@ -40,6 +40,7 @@
     - [ ] ...
   - [x] telescope
   - [ ] nvim-dap-ui
+    - Assign `<leader>!` to toggle dap-ui
   - [ ] Customize [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim)
 
 - Others
