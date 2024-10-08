@@ -17,7 +17,7 @@
         But I want to merge them.
   - [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
   - git interface
-    - (git-conflict)[https://github.com/akinsho/git-conflict.nvim] : edit conflict ( First check if `neogit` is sufficient. )
+    - [git-conflict](https://github.com/akinsho/git-conflict.nvim) : edit conflict ( First check if `neogit` is sufficient. )
     - ...
   - [supermaven.nvim](https://dotfyle.com/plugins/supermaven-inc/supermaven-nvim) : Copilot
   - Installed
