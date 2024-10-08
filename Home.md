@@ -6,6 +6,7 @@
   - [ ] other distros
 
 - neovim plugins
+  - [neotest](https://github.com/nvim-neotest/neotest) : interactions with tests
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
     - lang
@@ -16,7 +17,7 @@
         But I want to merge them.
   - [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo) : folder using lsp or tree-sitter
   - git interface
-    - [ ] neogit
+    - (git-conflict)[https://github.com/akinsho/git-conflict.nvim] : edit conflict ( First check if `neogit` is sufficient. )
     - ...
   - [supermaven.nvim](https://dotfyle.com/plugins/supermaven-inc/supermaven-nvim) : Copilot
   - Installed
@@ -28,6 +29,7 @@
     - nvim-dap-ui
     - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) : yazi (File explorer) on floating windows
     - [avante.nvim](https://github.com/yetone/avante.nvim) : AI
+    - neogit
     
 
 - learn how to use
