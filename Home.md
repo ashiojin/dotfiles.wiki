@@ -6,6 +6,7 @@
   - [ ] other distros
 
 - neovim plugins
+  - [conform.nvim](https://github.com/stevearc/conform.nvim) : improve formatter behavior
   - [neotest](https://github.com/nvim-neotest/neotest) : interactions with tests
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
   - DAP
