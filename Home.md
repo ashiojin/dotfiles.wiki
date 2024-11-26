@@ -6,6 +6,7 @@
   - [ ] other distros
 
 - neovim plugins
+  - [snacks.nvim](https://github.com/folke/snacks.nvim?tab=readme-ov-file)
   - [conform.nvim](https://github.com/stevearc/conform.nvim) : improve formatter behavior
   - [neotest](https://github.com/nvim-neotest/neotest) : interactions with tests
   - [vim-rengbang](https://github.com/deris/vim-rengbang)
